@@ -1,0 +1,8 @@
+{
+  "schema": "author_derived.final_ridge_protocol.v1",
+  "final_selected_alpha": 100.0,
+  "evidence_kind": "SOURCE_ATTESTATION_OF_SAVED_FINAL_SELECTION",
+  "source_role": "historical_supervised_control_saved_final_fit_report",
+  "source_sha256": "59841fcf65201e18fec89714f76eca8f66019cfe54d8a27dc2acbe88fe8b810d",
+  "limitations": "Records the saved final selected alpha; does not refit Ridge or rederive final selection from original training features."
+}

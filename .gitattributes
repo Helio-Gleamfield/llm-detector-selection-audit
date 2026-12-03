@@ -1,0 +1,7 @@
+* text=auto eol=lf
+src/** -text
+data/historical/** -text
+DATA_ATTRIBUTION_AND_SCOPE.md -text
+checks/verify_example_arms.py -text
+requirements.txt -text
+*.png binary

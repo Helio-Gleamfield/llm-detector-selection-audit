@@ -1,0 +1,5 @@
+experiment_date_UTC,requested_model_id,returned_model_ids,max_completion_tokens,native_parameters,response_format,planned_slots,dispatched,valid
+2026-11-09,qwen3.8-max-0902,qwen3.8-max-0902,32768,{},json_object,16,16,16
+2026-11-09,glm-5.3,glm-5.3,32768,{},json_object,16,16,16
+2026-11-09,kimi-k3.1-pro,kimi-k3.1-pro,32768,{},json_object,16,16,16
+2026-11-09,MiniMax-M2.5,MiniMax-M2.5,32768,{},omitted; unsupported,16,15,14
