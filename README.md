@@ -54,7 +54,7 @@ See the [reproducibility notes](docs/REPRODUCIBILITY.md) for the detector checks
 
 ## Research status and limitations
 
-This private research artifact follows the verified local manuscript revision subtitled *Evaluating LLM Recommendations*. The replay starts from saved outcomes and decisions. It leaves original signals, hosted responses and model refits outside its scope. The MITDB follow-up adds records within one source, and the masking contrast changes prompt length and missingness cues as well as numerical availability.
+The frozen evidence in this repository matches the 19 November 2026 manuscript and supplement, *From Detector Choices to Detection Utility: Auditing LLM-Based Selection*. The replay starts from saved outcomes and decisions. It leaves original signals, hosted responses and model refits outside its scope. The MITDB follow-up adds records within one source, and the masking contrast changes prompt length and missingness cues as well as numerical availability.
 
 ## Citation and acknowledgements
 

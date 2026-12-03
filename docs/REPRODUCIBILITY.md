@@ -2,7 +2,7 @@
 
 ## Verified local research package
 
-The source is the later local copy of the 15 November revision bundle. Its nested supplement binds the manuscript, the experiment configuration and the frozen evidence. The source subset used here preserves all three evaluation modules and the three frozen replay inputs byte-for-byte. The repository keeps the subtitle *Evaluating LLM Recommendations* in its version note. The later reported title *Auditing LLM-Based Selection* and actual submission identity have yet to be matched to a local manuscript and supplement. The 17 November local P0/P1 audit is a separate historical check, so its top-k diagnostic is outside the reported manuscript endpoints.
+The three frozen replay inputs, three evaluation modules and experiment configuration match the 19 November 2026 supplement byte-for-byte. The PDF inside that supplement matches the corresponding manuscript, *From Detector Choices to Detection Utility: Auditing LLM-Based Selection*, which revises the presentation of the 15 November evidence. The 17 November local P0/P1 audit is a separate historical check, so its top-k diagnostic is outside the reported manuscript endpoints.
 
 ## Commands
 
